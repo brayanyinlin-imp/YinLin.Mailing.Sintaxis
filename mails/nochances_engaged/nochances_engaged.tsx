@@ -1,14 +1,14 @@
 import { Disclaimer, Footer, Image, Layout, Text, utm } from "#brands/nhss";
 
 const u = utm({
-  campaign: "23nov_b_activos_correos_nochances_engaged_promo2_1",
+  campaign: "25nov_b_activos_correos_nochances_engaged_promo2_1",
 });
 const premios = u.link("/premios");
 
 export default Layout({
-  subject: "🔥 ¡Hermanito, tu primera compra de chances vale X2!",
+  subject: "👀 Te queda un día para aprovechar esto, hermanito...",
   preheader:
-    "🏠 Aprovecha tu 2x1 en chances para el 2do depa en Miraflores + cochera.",
+    "Tu 2x1 para el depa en Miraflores + cochera está por despedirse.",
   body: [
     Image({
       src: "NHSSV2_TU_COMPRA_VALE_X2_BANNER.png",
@@ -21,13 +21,13 @@ export default Layout({
       size: 18,
       padding: [20, 0],
     }),
-    Image({
-      src: "NHSSV2_RECIBES_EL_DOBLE_POR_EL_MISMO_PRECIO_TITULO.png",
-      alt: "Recibes el doble por el mismo precios",
-      width: "70%",
-      href: premios,
-      padding: [10, 10],
-    }),
+    // Image({
+    //   src: "NHSSV2_RECIBES_EL_DOBLE_POR_EL_MISMO_PRECIO_TITULO.png",
+    //   alt: "Recibes el doble por el mismo precios",
+    //   width: "70%",
+    //   href: premios,
+    //   padding: [10, 10],
+    // }),
     Image({
       src: "NHSSV2_2X1_EN_CHANCES_2DO_DEPA_ASSET.png",
       alt: "2 por 1 en chances en el segundo depa amoblado en miraflors con cochera",
