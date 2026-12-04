@@ -1,17 +1,17 @@
-// Migración de templates/antichurn_achorado_poweruser/7d.html
+// Migración de templates/antichurn_achorado_poweruser/24h.html
 import { Disclaimer, Footer, Image, Layout, Text, utm } from "#brands/nhss";
 
-const u = utm({ campaign: "01oct_a_antichurnachorado_poweruser15chances" });
+const u = utm({ campaign: "01dic_a_antichurnachorado_poweruser15chances" });
 const renovar = u.link("/mi-cuenta/renovar-suscripcion");
 
 export default Layout({
   // TODO: la plantilla no tenía asunto; confirmar.
-  subject: "{{name}}, renueva tu Plan Achorado y te regalamos 15 chances",
+  subject: "⏰ ¡Últimas 24 horas! Renueva y recibe 15 chances para el depa",
   preheader:
-    "Porque renovar también podría venir con llaves 🔑 Te damos 10 chances de regalo.",
+    "Mañana puede ser tarde… renueva hoy y podrías subirte a tu próximo carrazo 🚗",
   body: [
     Image({
-      src: "NHSSV2_FALTAN_7_DÍAS_PARA_QUE_VENZA_TU_PLAN_BANNER.png",
+      src: "NHSS_RENUEVA_TU_SUSCRIPCION_BANNER.png",
       alt: "Faltan 7 días para que venza tu plan",
       href: renovar,
     }),
@@ -40,33 +40,60 @@ export default Layout({
       padding: [10, 10],
     }),
     Image({
-      src: "NHSSV2_BIGPRIZE_ANTICHURN_DECEMBER.png",
+      src: "NHSSV2_CAMPAIGN_ANTICHURN_DICIEMBRE_PRIZE.png?v=1",
       alt: "Gran sorteo del 31 de diciembre: Gana el primer departamento amoblado en Miraflores más un bono de 10 chances de regalo. Haz clic para participar y consultar las bases.",
       width: "80%",
       href: renovar,
       padding: [10, 20],
     }),
     Image({
-      src: "NHSSV2_ANTICHURN_ASSET_04_NOV.png",
-      alt: "Sorteo del 26 de noviembre: Acumula 5 chances adicionales para ganar una camioneta BMW X3 20 Confort sDrive 2027 en color Gris Metalizado. Haz clic para participar.",
+      src: "NHSSV2_CAMPAIGN_31_DICIEMBRE_5_CHANCES_ASSET.png",
+      alt: "Sorteo del 31 de diciembre: Acumula 5 chances adicionales para ganar un Mercedez Benz GLC 200 Advanced 2027. Haz clic para participar.",
       width: "60%",
       href: renovar,
       padding: [10, 10],
     }),
     Image({
-      src: "NHSSV2_ASSET_ADF_POWERUSER_NOV.png",
+      src: "NHSSV2_QUIERO_RENOVAR_BUTTON.png",
+      alt: "Quiero renovar",
+      width: 251,
+      href: renovar,
+      padding: [10, 20],
+    }),
+    Image({
+      src: "NHSSV2_ASI_DE_FACIL_ACHORADO_ASSET.png",
       alt: "Pasos para participar: Renueva tu plan usando Tarjeta para recibir 10 chances adicionales para el departamento de diciembre y 5 chances adicionales para el sorteo del BMW. Haz clic aquí para renovar.",
       href: renovar,
       padding: [20, 20],
     }),
+
     Image({
-      src: "NHSSV2_TU_PUEDES_SER_UNO_DE_NUESTROS_SUERTUDOS_ANTICHURN.png",
-      alt: "Tú puedes ser uno de estos suertudos",
+      src: "NHSSV2_NUESTROS_SUERTUDOS_YA_ESTAN_CELEBRANDO_NOVEMBER.png",
+      alt: "Nuestros suertudos ya están celebrando",
+      width: "100%",
       href: renovar,
-      padding: [20, 20],
+      padding: [0, 20],
+    }),
+    Text({
+      html: (
+        <>
+          ¡Apura! Solo tienes{" "}
+          <span class="fw-700 text-secondary">
+            <strong>
+              <b>HASTA MAÑANA</b>
+            </strong>
+          </span>{" "}
+          <span class="fw 700">
+            <strong>
+              <b>PARA aprovechar esta oportunidad</b>
+            </strong>
+          </span>
+        </>
+      ),
+      padding: [10, 20],
     }),
     Image({
-      src: "NHSS_TERMINE_TU_SUSCRIPCION.png",
+      src: "NHSSV2_CAMPAIGN_PROMO_DISPONIBLE_HASTA_31_DE_DICIEMBRE_ASSET.png",
       alt: "Apura, solo tienes hasta que termine tu suscripción para aprovechar esta oportunidad",
       width: "80%",
       href: renovar,
@@ -85,12 +112,12 @@ export default Layout({
       padding: [0, 30],
     }),
     Footer({
-      href: "https://drive.google.com/file/d/1efyygHlbtAAjDKndMvSqqrDtJLD8vBit/view",
+      href: "https://drive.google.com/file/d/18PjF-z3ErCYounQRAsSLPNVB8LYidml7/view",
     }),
     Disclaimer({
       extra: [
-        // TODO: la plantilla dice "plan opulencia" en un mail de Plan Achorado; confirmar.
-        "La promo solo incluye renovación en plan opulencia.",
+        "La vigencia de la promoción estará determinada por la fecha de vencimiento de la suscripción actual de cada usuario o por el 31 de diciembre de 2026 a las 11:59 a. m. (hora peruana), lo que ocurra primero. Vencido dicho plazo, el usuario no podrá acceder a la promoción.",
+        "La promo solo incluye renovación en plan achorado.",
         "Recuerda, adquirir más chances no asegura que ganarás. Sólo aumenta tus probabilidades de ganar.",
       ],
     }),
