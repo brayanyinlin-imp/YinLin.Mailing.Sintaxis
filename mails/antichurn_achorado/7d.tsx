@@ -1,14 +1,14 @@
 // Migración de templates/antichurn_achorado/7d.html
 import { Disclaimer, Footer, Image, Layout, Text, utm } from "#brands/nhss";
 
-const u = utm({ campaign: "01oct_a_antichurnachorado_normal" });
+const u = utm({ campaign: "01dic_a_antichurnachorado_normal" });
 const renovar = u.link("/mi-cuenta/renovar-suscripcion");
 
 export default Layout({
-  // TODO: la plantilla no tenía asunto; confirmar.
-  subject: "Hermanit@, renueva tu Plan Achorado y te regalamos chances",
+  subject:
+    "🚗Renueva ahora y te regalamos 15 chances en el Departamento de Diciembre ",
   preheader:
-    "Porque renovar también podría venir con llaves 🔑 Te damos 10 chances de regalo.",
+    "Porque renovar también podría venir con llaves 🔑 Te damos 15 chances de regalo en el 1er depa de diciembre",
   body: [
     Image({
       src: "NHSS_RENUEVA_TU_SUSCRIPCION_BANNER.png",
@@ -18,7 +18,7 @@ export default Layout({
     Image({
       src: "NHSSV2_RENUEVA_Y_TE_REGALAMOS_CHANCES.png",
       alt: "Renueva y te regalamos chances",
-      width: "60%",
+      width: "50%",
       href: renovar,
       padding: [20, 10],
     }),
@@ -31,46 +31,72 @@ export default Layout({
     Text({
       html: (
         <>
-          <b>RENUEVA</b> tu Plan Achorado y te damos por la compra de chances{" "}
-          <b>10 chances en el 1er depa de diciembre y 5 chances en el BMW:</b>
+          <span class="fw-700">
+            <strong>
+              <b>RENUEVA</b>
+            </strong>
+          </span>{" "}
+          tu Plan Achorado y te damos{" "}
+          <span class="fw-700">
+            <strong>
+              <b>
+                15 chances en el 1er depa de diciembre y 5 chances en el
+                Mercedes Benz:
+              </b>
+            </strong>
+          </span>
         </>
       ),
       padding: [10, 30],
     }),
     Image({
-      src: "NHSSV2_PREMIOS_DEL_31_DE_DICIEMBRE_ACHORADO_NORMAL.png",
-      alt: "Gran sorteo del 31 de diciembre: Gana el primer departamento amoblado en Miraflores más un bono de 10 chances de regalo. Haz clic para participar y consultar las bases.",
+      src: "NHSSV2_CAMPAIGN_ANTICHURN_DICIEMBRE_PRIZE.png",
+      alt: "Gran sorteo del 31 de diciembre: Gana el primer departamento amoblado en Miraflores más un bono de 15 chances de regalo. Haz clic para participar y consultar las bases.",
       width: "70%",
       href: renovar,
       padding: [0, 20],
+      bust: true
     }),
     Image({
-      src: "NHSSV2_ANTICHURN_ASSET_04_NOV.png",
-      alt: "Sorteo del 26 de noviembre: Acumula 5 chances adicionales para ganar una camioneta BMW X3 20 Confort sDrive 2027 en color Gris Metalizado. Haz clic para participar.",
+      src: "NHSSV2_CAMPAIGN_31_DICIEMBRE_5_CHANCES_ASSET.png",
+      alt: "Sorteo del 31 de diciembre: Acumula 5 chances adicionales para ganar un Mercedez Benz GLC 200 Advanced 2027. Haz clic para participar.",
       width: "60%",
       href: renovar,
-      padding: [0, 20],
+      padding: [10, 10],
+      bust: true
     }),
-    Text({
-      html: (
-        <>
-          El 2x1 aplica cuando compras chances <b>durante la promo.</b>
-        </>
-      ),
-      padding: [0, 10],
+    Image({
+      src: "NHSSV2_QUIERO_RENOVAR_BUTTON.png",
+      alt: "Quiero renovar",
+      width: 251,
+      href: renovar,
+      padding: [10, 10],
+      bust: true
     }),
-    Text({ html: "Así funciona:", variant: "highlight" }),
-    Text({ html: "👉 Compras 30 chances", padding: [10, 0] }),
-    Text({ html: "👉 Recibes 60 chances", padding: [0, 30] }),
     Image({
       src: "NHSSV2_NUESTROS_SUERTUDOS_YA_ESTAN_CELEBRANDO_NOVEMBER.png",
       alt: "Nuestros suertudos ya están celebrando",
-      width: 440,
+      width: "100%",
       href: renovar,
       padding: [0, 20],
+      bust: true
+    }),
+    Text({
+      html: <>¡Apura, hermanito!</>,
+      padding: [10, 0],
+    }),
+    Text({
+      html: (
+        <span class="fw-700">
+          <strong>
+            <b>¡NO DEJES PASAR ESTA OPORTUNIDAD!</b>
+          </strong>
+        </span>
+      ),
+      padding: [0, 30],
     }),
     Image({
-      src: "NHSS_TERMINE_TU_SUSCRIPCION.png",
+      src: "NHSSV2_CAMPAIGN_PROMO_DISPONIBLE_HASTA_31_DE_DICIEMBRE_ASSET.png",
       alt: "Apura, solo tienes hasta que termine tu suscripción para aprovechar esta oportunidad",
       width: "80%",
       href: renovar,
@@ -84,10 +110,12 @@ export default Layout({
       padding: [0, 20],
     }),
     Footer({
-      href: "https://drive.google.com/file/d/1p1ZhlvfMy8o7z2x6A5I3Amxir1pd0jMU/view",
+      href: "https://drive.google.com/file/d/15M7PtIEobKbryPOGFqgvZlFdEC-IEOJC/view",
     }),
     Disclaimer({
       extra: [
+        "La vigencia de la promoción estará determinada por la fecha de vencimiento de la suscripción actual de cada usuario o por el 31 de diciembre de 2026 a las 11:59 a. m. (hora peruana), lo que ocurra primero. Vencido dicho plazo, el usuario no podrá acceder a la promoción.",
+        "La promo solo incluye renovación en plan achorado.",
         "Recuerda, adquirir más chances no asegura que ganarás. Sólo aumenta tus probabilidades de ganar.",
       ],
     }),
