@@ -6,7 +6,7 @@ const renovar = u.link("/mi-cuenta/renovar-suscripcion");
 
 export default Layout({
   // TODO: la plantilla no tenía asunto; confirmar.
-  subject: "{{name}}, renueva tu Plan Opulencia y te regalamos 15 chances",
+  subject: "⏰ ¡Últimas 24 horas! Renueva y recibe 15 chances para el depa",
   preheader:
     "Mañana puede ser tarde… renueva hoy y entrar a tu siguiente depa 🚗",
   body: [
@@ -40,21 +40,28 @@ export default Layout({
       padding: [10, 10],
     }),
     Image({
-      src: "NHSSV2_BIGPRIZE_ANTICHURN_DECEMBER.png",
+      src: "NHSSV2_CAMPAIGN_ANTICHURN_DICIEMBRE_PRIZE.png?v=1",
       alt: "Gran sorteo del 31 de diciembre: Gana el primer departamento amoblado en Miraflores más un bono de 10 chances de regalo. Haz clic para participar y consultar las bases.",
       width: "80%",
       href: renovar,
       padding: [10, 20],
     }),
     Image({
-      src: "NHSSV2_ANTICHURN_ASSET_04_NOV.png",
-      alt: "Sorteo del 26 de noviembre: Acumula 5 chances adicionales para ganar una camioneta BMW X3 20 Confort sDrive 2027 en color Gris Metalizado. Haz clic para participar.",
+      src: "NHSSV2_CAMPAIGN_31_DICIEMBRE_5_CHANCES_ASSET.png",
+      alt: "Sorteo del 31 de diciembre: Acumula 5 chances adicionales para ganar un Mercedez Benz GLC 200 Advanced 2027. Haz clic para participar.",
       width: "60%",
       href: renovar,
       padding: [10, 10],
     }),
     Image({
-      src: "NHSSV2_ASI_DE_FACIL_POWERUSER_OPULENCIA_NOVEMBER.png",
+      src: "NHSSV2_QUIERO_RENOVAR_BUTTON.png",
+      alt: "Quiero renovar",
+      width: 251,
+      href: renovar,
+      padding: [10, 10],
+    }),
+    Image({
+      src: "NHSSV2_CAMPAIGN_ASI_DE_FACIL_POWERUSER_OPULENCIA_ASSET.png",
       alt: "Pasos para participar: Renueva tu plan usando Yape o Tarjeta para recibir 10 chances adicionales para el departamento de diciembre y 5 chances adicionales para el sorteo del BMW. Haz clic aquí para renovar.",
       href: renovar,
       padding: [20, 20],
@@ -65,9 +72,27 @@ export default Layout({
       href: renovar,
       padding: [20, 20],
     }),
+    Text({
+      html: (
+        <>
+          ¡Apura! Solo tienes{" "}
+          <span class="fw-700 text-secondary">
+            <strong>
+              <b>HASTA MAÑANA</b>
+            </strong>
+          </span>{" "}
+          <span class="fw 700">
+            <strong>
+              <b>PARA aprovechar esta oportunidad</b>
+            </strong>
+          </span>
+        </>
+      ),
+      padding: [10, 20],
+    }),
     Image({
-      src: "NHSS_HASTA_MANIANA.png",
-      alt: "Apura, solo tienes hasta mañana para aprovechar esta oportunidad",
+      src: "NHSSV2_CAMPAIGN_PROMO_DISPONIBLE_HASTA_31_DE_DICIEMBRE_ASSET.png",
+      alt: "Apura, solo tienes hasta que termine tu suscripción para aprovechar esta oportunidad",
       width: "80%",
       href: renovar,
       padding: [0, 20],
@@ -85,12 +110,13 @@ export default Layout({
       padding: [0, 30],
     }),
     Footer({
-      href: "https://drive.google.com/file/d/1EVqhlGDw2ZxOxuZzy1Jv-g940denFZ-o/view",
+      href: "http://drive.google.com/file/d/1rl0M42vMXlTeoyyPPVACLvC4oifsFbe0/view",
     }),
     Disclaimer({
       extra: [
+        "La vigencia de la promoción estará determinada por la fecha de vencimiento de la suscripción actual de cada usuario o por el 31 de diciembre de 2026 a las 11:59 a. m. (hora peruana), lo que ocurra primero. Vencido dicho plazo, el usuario no podrá acceder a la promoción.",
         "La promo solo incluye renovación en plan opulencia.",
-        "Recuerda, adquirir más chances no asegura que ganarás. Sólo aumenta tus probabilidades de ganar.",
+        "Recuerda, adquirir más chances no asegura que ganarás. Sólo aumenta tus probabilidades de ganar. ",
       ],
     }),
   ],
