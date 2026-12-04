@@ -39,7 +39,11 @@ const build = (): void => {
   building = true
   const started = Date.now()
   let output = ''
-  const child = spawn(process.execPath, ['--import', 'tsx', join(root, 'src', 'build.ts')], { cwd: root })
+  const child = spawn(process.execPath, ['--import', 'tsx', join(root, 'src', 'build.ts')], {
+    cwd: root,
+    // Avisa al build que es dev: p. ej. Image no agrega ?version= en cada recarga.
+    env: { ...process.env, MAILING_DEV: '1' },
+  })
   child.stdout.on('data', (d) => (output += d))
   child.stderr.on('data', (d) => (output += d))
   child.on('close', (code) => {
