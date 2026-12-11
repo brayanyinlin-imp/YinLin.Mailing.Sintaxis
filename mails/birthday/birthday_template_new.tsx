@@ -1,67 +1,64 @@
 // Migración de templates/birthday/birthday_template_new.html
 import { Disclaimer, Footer, Image, Layout, Text, utm } from "#brands/nhss";
 
-// La plantilla usaba "18nov_a_activos_cumpleaños_r1": la "ñ" no es válida en utm_campaign.
-const u = utm({ campaign: "18nov_a_activos_cumpleanos_r1" });
+const u = utm({ campaign: "04dic_a_cumple_dic" });
 const beneficios = u.link("/beneficios");
+const premios = u.link("/premios");
 
 export default Layout({
   // TODO: la plantilla no tenía asunto; confirmar.
-  subject: "Tu cumpleaños sigue dando frutos 🎂",
-  preheader: "iHOP, iNutrico, LongHorn y muchas más te tienen una sorpresa",
+  subject: "🎉 Feliz cumple, marrón 🍀 Este mes la suerte te guiña el ojo",
+  preheader: "Tu cumple viene con regalo… y con chances duplicadas 😏🔥",
   body: [
     Image({
       src: "NHSSV2_FELIZ_CUMPLEANIOS_MARRON_BANNER.png",
       alt: "Feliz cumpleaños marron",
       href: beneficios,
     }),
+    Text({
+      html: "🎂 ¡{{name}},",
+      variant: "highlight",
+      size: 24,
+      padding: [10, 0],
+    }),
     Image({
-      src: "NHSSV2_TU_CUMPLEANOS_SIGUE_DANDO_FRUTOS_TITULO.png",
-      alt: "Tu cumpleaños sigue dando frutos",
+      src: "NHSSV2_ESTAS_DE_CUMPLE_TITLE.png",
+      alt: "Estas de cumple",
       width: "50%",
       href: beneficios,
-      padding: [20, 10],
+      padding: [10, 10],
     }),
     Text({
-      html: "Solo queríamos recordarte que aún tienes beneficios especiales esperándote durante todo tu mes de cumpleaños.",
-      padding: [0, 20],
-    }),
-    Image({
-      src: "NHSSV2_VER_BENEFICIOS_BUTTON_2.png",
-      alt: "Botón Ver beneficios",
-      width: 236,
-      href: beneficios,
-      padding: [0, 20],
+      html: "¿Pensaste que no nos íbamos a acordar?",
+      variant: "primary",
+      size: 18,
+      padding: [10, 0],
     }),
     Text({
-      html: "Todavía estás a tiempo de engreírte",
-      variant: "highlight",
-      size: 20,
-      padding: [0, 20],
+      html: "Tampoco somos tan desgraciados, marrón. 😂",
+      padding: [0, 0],
+    }),
+    Text({
+      html: "Este mes te toca celebrar y por tu cumple nos juntamos con algunas marcas para dejarte tus gustitos.",
+      padding: [0, 20]
     }),
     Image({
-      src: "NHSSV2_BENEFITS_BIRTHDAY_18_NOV.png",
+      src: "NHSSV2_CAMPAIGN_BIRTHDAY_BENEFITS_4_DEC_ASSET.png",
       alt: "Beneficios de cumpleaños: una porción de 4 tequeños en LongHorn, 50 pips de descuento en TuCambista, 1 pancake gratis en IHOP & Applebee’s y 2x1 en todo el local de Jump Spot.",
       width: "80%",
       href: beneficios,
       padding: [0, 20],
     }),
     Text({
-      html: "Imágenes referenciales.",
+      html: "Imágenes referenciales. Aplica términos y condiciones",
       variant: "note",
       size: 14,
-      padding: [5, 0],
-    }),
-    Text({
-      html: "Recuerda que cada marca aliada tiene sus propios términos y condiciones",
-      variant: "note",
-      size: 14,
-      padding: [0, 20],
+      padding: [5, 15],
     }),
     Image({
-      src: "NHSSV2_VER_MIS_BENEFICIOS_BUTTON.png",
-      alt: "Botón Ver mis beneficios",
-      width: 283,
+      src: "NHSSV2_QUIERO_MIS_BENEFICIOS_BUTTON.png",
+      alt: "Botón Quiero mis beneficios",
+      width: 325,
       href: beneficios,
       padding: [0, 20],
     }),
@@ -98,17 +95,45 @@ export default Layout({
       padding: [0, 20],
     }),
     Image({
-      src: "NHSSV2_TU_2X1_POR_LA_COMPRA_DE_CHANCES_SIGUE_ACTIVO_BIRTHDAY.png",
+      src: "NHSSV2_VER_PREMIOS_BUTTON.png",
+      alt: "Botón Ver premios",
+      width: 204,
+      href: premios,
+      padding: [0, 20],
+    }),
+    Image({
+      src: "NHSSV2_PENSASTE_QUE_ESO_ERA_TODO_TITLE.png",
+      alt: "Pensaste que eso era todo",
+      width: "70%",
+      href: premios,
+      padding: [0, 20],
+    }),
+    Image({
+      src: "NHSSV2_2X1_CHANCES_CUMPLEAÑOS_BANNER.png",
       alt: "Tu 2X1 por la compra de chances sigue activo. Se activa automáticamente durante tu mes de cumpleaños. Quiero mi 2x1.",
       href: u.link("/premios"),
     }),
+    Image({
+      src: "NHSSV2_VER_PREMIOS_BUTTON.png",
+      alt: "Botón Ver premios",
+      width: 204,
+      href: premios,
+      padding: [20, 0],
+    }),
+    Image({
+      src: "NHSSV2_FELIZ_CUMPLEANIOS_DE_PARTE_DE_TODO_EL_EQUIPO.png",
+      alt: "",
+      width: "80%",
+      padding: [10, 20],
+      href: u.link("/premios"),
+    }),
     Footer({
-      href: "https://drive.google.com/file/d/1TwQ8FCt_MPkbmuTrIhUWCXtSIfwaBsB7/view",
+      href: "https://drive.google.com/file/d/1LtNSuEpVVUus0P3l9O55EVWV3WD4wevr/view",
     }),
     Disclaimer({
       extra: [
         "Compra máxima de 300 chances y mínima de 20 chances.",
-        "Promoción 2x1 válida del 02 de noviembre al 26 de noviembre a las 11:59am.",
+        "Promoción 2x1 válida del 1 de diciembre hasta el 26 de diciembre de 2026.",
         "Recuerda, adquirir más chances no garantiza ganar; solo aumenta tus probabilidades.",
       ],
     }),
